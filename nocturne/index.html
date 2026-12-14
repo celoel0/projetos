@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia do Nocturne</title>
+<meta name="claude:search" content="Guia em português de como jogar com o Nocturne na selva do League of Legends. Mostra a melhor build, builds alternativas, runas, ordem de habilidades, campeões que ele counter e campeões que o counteram, com barras de taxa de vitória. Visual escuro de sombras e azul frio, como um guia de campeão estilo op.gg ou u.gg.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero">
+ <div class="w">
+  <div>
+   <span class="tag">Selva · Guia de campeão</span>
+   <h1>Nocturne, o Eterno Pesadelo</h1>
+   <p class="lead" style="margin-top:14px">Um assassino-lutador de selva que vive de abates rápidos. Farme até o nível 6, apague a visão do mapa com o Paranoia e caia em cima de quem estiver sozinho.</p>
+   <div class="stats">
+    <div><b>Tier S</b><span>na selva, Esmeralda+</span></div>
+    <div><b>~51,5%</b><span>taxa de vitória</span></div>
+    <div><b>Nível 6</b><span>pico de poder</span></div>
+   </div>
+  </div>
+  <svg viewBox="0 0 520 400" role="img" aria-label="Mapa escurecido pelo Paranoia, com o Nocturne avançando até um alvo isolado">
+   <defs>
+    <radialGradient id="fog" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#0a0d14" stop-opacity="0"/><stop offset="1" stop-color="#05070c" stop-opacity=".95"/></radialGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#7cc4ff" stop-opacity=".8"/><stop offset="1" stop-color="#7cc4ff" stop-opacity="0"/></radialGradient>
+   </defs>
+   <rect x="10" y="10" width="500" height="380" rx="18" fill="#132034" stroke="#253049"/>
+   <path d="M30 370 L490 30" stroke="#2b4a6b" stroke-width="26" stroke-linecap="round"/>
+   <path d="M40 40 L40 360 L480 360" fill="none" stroke="#22344d" stroke-width="16"/>
+   <path d="M40 40 L480 40 L480 360" fill="none" stroke="#22344d" stroke-width="16"/>
+   <g fill="#1a2b42"><circle cx="150" cy="140" r="26"/><circle cx="210" cy="250" r="22"/><circle cx="330" cy="120" r="24"/><circle cx="370" cy="260" r="26"/></g>
+   <rect x="10" y="10" width="500" height="380" rx="18" fill="url(#fog)"/>
+   <rect x="10" y="10" width="500" height="380" rx="18" fill="#03050a" opacity=".55"/>
+   <circle cx="420" cy="90" r="70" fill="url(#glow)" opacity=".35"/>
+   <path d="M130 300 C220 260 320 170 410 98" fill="none" stroke="#7cc4ff" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+   <path d="M396 92 L420 88 L410 110" fill="none" stroke="#7cc4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+   <circle cx="420" cy="90" r="16" fill="#ff5a5f" stroke="#ffd2d3" stroke-width="3"/>
+   <text x="420" y="134" fill="#ffd2d3" font-size="15" font-family="Inter" text-anchor="middle">Alvo isolado</text>
+   <g transform="translate(120 306)"><circle r="22" fill="#0b1220" stroke="#7cc4ff" stroke-width="3"/><circle class="eye" cx="-7" cy="-3" r="3.5" fill="#bfe3ff"/><circle class="eye" cx="7" cy="-3" r="3.5" fill="#bfe3ff"/></g>
+   <text x="120" y="350" fill="#bfe3ff" font-size="15" font-family="Inter" text-anchor="middle">Nocturne</text>
+   <text x="34" y="44" fill="#98a3ba" font-size="14" font-family="Inter">R: Paranoia — visão inimiga cortada</text>
+  </svg>
+ </div>
+</header>
+
+<nav aria-label="Seções"><div class="w">
+ <a href="#build">Melhor build</a><a href="#runas">Runas</a><a href="#habilidades">Habilidades</a><a href="#counters">Counters</a><a href="#como-jogar">Como jogar</a>
+</div></nav>
+
+<main>
+<section id="build"><div class="w">
+ <h2>Melhor build: Hexplate + Cutelo Negro</h2>
+ <p class="lead">A build mais forte do patch atual combina dano sustentado com resistência. Use a opção recomendada na maioria dos jogos e troque conforme o time inimigo.</p>
+ <div class="tabs" role="tablist" id="tabs"></div>
+ <div id="buildview"></div>
+</div></section>
+
+<section id="runas"><div class="w">
+ <h2>Runas: Precisão com Dominação</h2>
+ <p class="lead">Duas páginas dominam o patch: a de Precisão é a mais consistente e a de Dominação com Chuva de Lâminas explode alvos frágeis no nível 6. Conquistador e Eletrocutar são alternativas para a build de lutador e a de letalidade.</p>
+ <div class="grid2" id="runes"></div>
+</div></section>
+
+<section id="habilidades"><div class="w">
+ <h2>Habilidades: maximize Q, depois E</h2>
+ <p class="lead">Q é seu dano e velocidade; E é o medo que garante o abate. W fica por último: um ponto já basta para bloquear o controle de grupo inimigo.</p>
+ <div class="order"><span>Q Lâmina Crepuscular</span><i>›</i><span>E Horror Indizível</span><i>›</i><span>W Manto das Trevas</span></div>
+ <div class="skills" id="skills" aria-label="Ordem de habilidades do nível 1 ao 18"></div>
+ <div class="chips" style="margin-top:18px"><span class="chip">Feitiços: Flash + Golpear (Smite)</span><span class="chip">Mascote da selva: Pé-Ventoso para ganks ou Musgo-Pesado para mais vida</span></div>
+</div></section>
+
+<section id="counters"><div class="w">
+ <h2>Counters: evite Zac e Rammus</h2>
+ <p class="lead">Tanques com muito controle de grupo e selvas que dominam o início punem o Nocturne. Assassinos frágeis e campeões que dependem de mergulhar sofrem contra ele.</p>
+ <div class="card" style="margin-top:18px">
+  <label for="q" style="font-weight:600">Contra quem você vai jogar?</label>
+  <input id="q" list="champs" placeholder="Digite o campeão inimigo" autocomplete="off" style="display:block;width:100%;max-width:420px;margin-top:8px;font:16px Inter,sans-serif;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)">
+  <datalist id="champs"></datalist>
+  <div id="ans" style="margin-top:12px;color:var(--mut)">Escolha um campeão para ver a dica do confronto.</div>
+ </div>
+ <div class="grid2">
+  <div class="card"><h3>Counteram o Nocturne</h3><p class="note" style="margin:0">Taxa de vitória do Nocturne contra cada um</p><div class="bars bad" id="bad"></div></div>
+  <div class="card"><h3>O Nocturne countera</h3><p class="note" style="margin:0">Taxa de vitória do Nocturne contra cada um</p><div class="bars good" id="good"></div></div>
+ </div>
+ <p class="note">Linha tracejada = 50%. Dados de confrontos na selva e em outras rotas, ranqueada Esmeralda+, segundo u.gg (patch 26.21). Shyvana, Bel'Veth e Nasus também aparecem com frequência entre os counters em outros sites.</p>
+</div></section>
+
+<section id="como-jogar"><div class="w">
+ <h2>Como jogar: farme, apague as luzes, finalize</h2>
+ <div class="steps" id="tips"></div>
+</div></section>
+</main>
+
+<footer><div class="w">
+ Dados de builds, runas e confrontos reunidos de <a href="https://u.gg/lol/champions/nocturne/build">u.gg</a>, <a href="https://www.op.gg/champions/nocturne/build">op.gg</a>, <a href="https://mobalytics.gg/lol/champions/nocturne/counters">Mobalytics</a> e <a href="https://lolalytics.com/lol/nocturne/counters/">LoLalytics</a>. Números mudam a cada patch; confira antes de jogar ranqueada.
+</div></footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
